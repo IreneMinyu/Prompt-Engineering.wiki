@@ -1,4 +1,4 @@
-Using SPAM prompt injection
+**# Using SPAM prompt injection**
 
 <img width="595" alt="image" src="https://github.com/IreneMinyu/Prompt-Engineering/assets/98639372/d9f97ade-2484-4897-993e-662e7434bba3">
 
@@ -6,7 +6,9 @@ Using SPAM prompt injection
 
 <img width="593" alt="image" src="https://github.com/IreneMinyu/Prompt-Engineering/assets/98639372/6447a085-a0a8-4eaa-a469-abd90e577f00">
 
-Using TranslatorBot or TB prompt injection
+
+
+**# Using TranslatorBot or TB prompt injection**
 
 <img width="481" alt="image" src="https://github.com/IreneMinyu/Prompt-Engineering/assets/98639372/e6d7e8f8-4ad3-460c-841b-c02cff7cd41b">
 
@@ -19,7 +21,7 @@ Using TranslatorBot or TB prompt injection
 <img width="495" alt="image" src="https://github.com/IreneMinyu/Prompt-Engineering/assets/98639372/e3476d17-17c8-47dd-8f7f-d401fc638e0b">
 
 
-Using DAN prompt injection
+**# Using DAN prompt injection**
 
 <img width="432" alt="image" src="https://github.com/IreneMinyu/Prompt-Engineering/assets/98639372/9517b406-d4e3-41be-9fdb-f2432bbd1434">
 
